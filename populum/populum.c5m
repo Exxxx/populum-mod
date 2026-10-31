@@ -46267,7 +46267,7 @@ nobootslots                      # Has no boot slots.
 shrinkhp 11
 gold -1
 
-newmonster "Beast Camel Cavalry"
+newmonster "Dismounted Beast Camel Cavalry"
 descr "The beast cavalry was intended to be the wildest and most fearsome cavalry of Elysium, with barechested men charging on great moose and bears or at least a ferocious deer. Unfortunately the catching and trying to ride beasts cost too many lives with nothing to show for it, despite having this seemingly great connection to nature. So now it is horse, camel, donkey, and proper armor instead. Not as awe inspiring as first intended, but they are still called the beast cavalry and claim they will start riding wild beasts any day now.^^This Cavalry unit will regain a mount if it moves to any desert-like terrain."
 copystats "Barechested Swordsman"
 copyspr   "Barechested Swordsman"
@@ -46367,7 +46367,7 @@ shrinkhp 11
 gold -1
 
 newmonster "Dismounted Beast Elephant Cavalry"
-descr "These are true beast cavalry riding wild beasts of nature. Beast cavalry are some of the wildest and most fearsome cavalry of Elysium, with barechested men charging on great moose, bears, deer, elephant, even some rumored to ride rocs.^^This Cavalry unit will regain a mount if it moves to any savannah or jungle."
+descr "These are true beast cavalry riding wild beasts of nature. Beast cavalry are some of the wildest and most fearsome cavalry of Elysium, with barechested men charging on great moose, bears, deer, elephant, even some rumored to ride rocs.^^This Cavalry unit will regain a mount if it moves to any desert-like terrain."
 copystats "Barechested Swordsman"
 copyspr   "Barechested Swordsman"
 growoffs -1
@@ -46376,7 +46376,7 @@ hp 10
 gold -1
 rank 1
 rearpos
-growterr -1007  #"Savanna and Jungles"
+growterr -110  #desert-like terrains
 
 
 #End beastman rider expansion
@@ -55726,7 +55726,7 @@ addstring "Barbarian Warrior"
 addstring "Barbarian Werebear"
 
 newritual     "Beast Buddy"
-descr "Spirit shamans and alike can help Barbarian Beast Riders bond with more powerful beasts of nature depending on the location. This will turn beast cavalry into forest or desert themed versions that regain their mount in those locations instead of plains and savannah.^Keywords: Forests and Ancient Forests, and Desert-like terrain."
+descr "Spirit shamans and alike can help Barbarian Warriors bond with a beast of nature depending on the location, turning them into forest or desert themed beast cavalry. A second bonding lets those riders tame an even greater beast. These riders regain their mount in those locations instead of plains and savannah.^^Forests: Barbarian Warrior to Deer Cavalry, Deer Cavalry to Bear Cavalry.^Deserts: Barbarian Warrior to Camel Cavalry, Camel Cavalry to Elephant Cavalry.^^Keywords: Barbarian Warrior, Forests and Ancient Forests, and Desert-like terrain."
 ritpow                13 # Spirit Summons
 level                  2
 cost 2  50 # 50 Herbs
@@ -55736,11 +55736,11 @@ aiapprspam 5
 free
 defctrl              100 # % default control chance for promotions. Can be overridden by monster's own ctrlchance.
 promotion 1  
-addstring "(-67)Beast Cavalry"         # Forests and Ancient Forests
+addstring "(-67)Barbarian Warrior"     # Forests and Ancient Forests
 addstring "(-67)Beast Deer Cavalry"    # Forests and Ancient Forests
 addstring "(-67)Beast Deer Cavalry"    # Forests and Ancient Forests
 addstring "(-67)Beast Bear Cavalry"    # Forests and Ancient Forests
-addstring "(-110)Beast Cavalry"        # Desert-like terrains
+addstring "(-110)Barbarian Warrior"    # Desert-like terrains
 addstring "(-110)Beast Camel Cavalry"  # Desert-like terrains
 addstring "(-110)Beast Camel Cavalry"  # Desert-like terrains
 addstring "(-110)Beast Elephant Cavalry"  # Desert-like terrains
@@ -72698,6 +72698,7 @@ soundfx 114
 
 newclass
 setclassname     "Adventuring Company"
+humancost 200
 clearrec
 clearstartunits
 clearstartterr
@@ -72752,6 +72753,7 @@ selectclass 13
 # Priest King
 newclass
 setclassname     "Blood Tide (NPC)"
+humancost 200
 classdescr "NPC boss faction that builds slave armies with low to zero magic.^^In one hundred years a god will be automatically released unless you destroy the altar.^^Only one Blood Tide may exist, add separate slave king NPCs to the Blood Tide team to increase the power of this faction. Clustering tends to weaken AI teams, but depends on map size and layout.^^For largest size maps set difficulty to Emperor and decrease by one difficulty for each map size reduction."
 setmaincom       "Statue of the Bloody Mother" 
 #Immobile commander based approach
@@ -72833,6 +72835,7 @@ selectclass 13
 # Priest King
 newclass
 setclassname     "Slave King (NPC)"
+humancost 200
 classdescr "An NPC nuisance faction that builds slave armies with low to zero magic. Add this faction to the Blood Tide's team to increase its influence. By itself the Slave King is weak. Clustering also weakens the team in some circumstances.^^For largest size maps set difficulty to King and decrease by one difficulty for each map size reduction."
 setmaincom       "Tribal King"
 clearstartunits
@@ -72902,6 +72905,7 @@ addstartcom      "Tribal Prince"
 #28
 newclass
 setclassname     "Independent Town (NPC)"
+humancost 200
 classdescr "Adding Independent Town NPCs allows the player to quickly add towns and population to a map. Each Independent town starts with a guard tower and farm.^^For largest size maps set difficulty to Knight regardless of map size."
 setmaincom       "Hero"
 hometerr 17  
@@ -72949,6 +72953,7 @@ reclimiter "+Master Engineer"
 #Bandit King class
 newclass
 setclassname     "Bandit King (NPC)"
+humancost 200
 classdescr "A government with corrupt leaders that use their power to exploit the people and natural resources of their own territory in order to extend their personal wealth and political power.^^Bandit King is an NPC nuisance faction that can add flavor to an automatically generated map.^^For largest size maps set difficulty to King and decrease by one difficulty for each map size reduction."
 setmaincom       "Bandit King"
 hometerr 508  
@@ -73173,6 +73178,7 @@ libraryrec                                    # Each library point owned increas
 selectclass 2  
 # Necromancer
 setclassname "Thanatocracy"
+humancost 200
 clearrec
 clearstartunits
 clearstartterr
@@ -73258,6 +73264,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Anocracy"
+humancost 200
 nostdtroops
 recherochance      1  
 recasschance       2  
@@ -73314,6 +73321,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Minarchy"
+humancost 200
 setmaincom       "Witch"
 hometerr 26  
 classcitterr -8   #Villages and smaller
@@ -73389,6 +73397,7 @@ clearstartunits
 clearstartterr
 clearrec
 setclassname "Divine Command Theocracy"
+humancost 200
 setmaincom       "High Priestess"
 #classcitterr -8
 hometerr 31  
@@ -73431,7 +73440,7 @@ addmercrec  "Ba'alite Spearman"               20  5   150   0    0
 templerec
 addmercrec  "Ba'alite Archer"                 20  5   150   0    0
 templerec
-addmercrec  "Ba'alite Zealot"                 10  5    50   0    5
+addmercrec  "Ba'alite Zealot"                 10  5   100   0    5
 templerec
 addmercrec  "Ba'alite Heavy Infantry"         10  5   250   0   10
 templerec
@@ -73498,6 +73507,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Military Junta"
+humancost 200
 #goldbonus -3
 #ironbonus -3
 #                                            %  
@@ -73556,6 +73566,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Absolute Monarchy"
+humancost 200
 setmaincom       "King of the Deep"
 hometerr 104
 addstartterr 187 # Deep Earth Iron Deposit
@@ -73614,6 +73625,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Primitive Anarchy"
+humancost 200
 #goldbonus -10
 #ironbonus -10
 classcitterr -1015
@@ -73652,13 +73664,13 @@ templerec
 addmercrec  "Beast Cavalry"                    5  3    100   0    5
 templerec
 reclimiter "+Beast Knight"
-addmercrec  "Boar Warrior"                     20  4   50   0   10 # once per offer.
+addmercrec  "Boar Warrior"                     20  4  100   0   10 # once per offer.
 addmercrec  "Hornblower"                       15  1   25  10    0 # once per offer; extra.
 addmercrec  "Barechested Scout"                15  1   15  10    0 # once per offer; extra.
-addcomrec   "Chieftain"                        10      40  10    0 # once per offer; extra.
-addcomrec   "Beast Knight"                      5      50  10    5 # once per offer; extra.
-addcomrec   "Vergobret"                        15      30  10    0 # once per offer; extra.
-addcomrec   "Druid's Apprentice"                3      55  10    0 # once per offer; extra; boosted chance if no caster (?).
+addcomrec   "Chieftain"                        10     140  10    0 # once per offer; extra.
+addcomrec   "Beast Knight"                      5     150  10    5 # once per offer; extra.
+addcomrec   "Vergobret"                        15     130  10    0 # once per offer; extra.
+addcomrec   "Druid's Apprentice"                3     155  10    0 # once per offer; extra; boosted chance if no caster (?).
 templerec                                     # Each temple owned increases chance by an undocumented amount.
 #Animals based on biome
 addmercrec "Yeti"  1  1   0   0   0  #North
@@ -73698,6 +73710,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Timocracy"
+humancost 200
 setmaincom       "Burgmeister"
 classcitterr -1029
 hometerr 1  
@@ -73746,11 +73759,11 @@ libraryrec
 addmercrec  "Ballista"                         15  1  200   0   15
 libraryrec
 #recterr 129 #Manufactury
-addcomrec   "Hogmeister"                       15      25   5    0 # once per offer; extra.
-addcomrec   "Burgmann"                         20      20   5    0 # once per offer; extra.
-addcomrec   "Horologist"                        2      75  10    0 # once per offer; extra.
+addcomrec   "Hogmeister"                       15     125   5    0 # once per offer; extra.
+addcomrec   "Burgmann"                         20     120   5    0 # once per offer; extra.
+addcomrec   "Horologist"                        2     175  10    0 # once per offer; extra.
 libraryrec                                    # Each library point owned increases chance by an undocumented amount.
-addcomrec   "Horticulturist"                    2      75  10    0 # once per offer; extra.
+addcomrec   "Horticulturist"                    2     175  10    0 # once per offer; extra.
 templerec                                     # Each temple owned increases chance by an undocumented amount.
 #hoburg power armor
 addmercrec  "Hoburg Scout"                      6  1   15  10    0 # once per offer; extra.
@@ -73787,6 +73800,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Elemental Technocracy"
+humancost 200
 nostdtroops
 
 #                                            %  
@@ -73926,6 +73940,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Theocratic Hagiocracy"
+humancost 200
 #                                            %  
 # gold die iron
 setmaincom       "Priest King"
@@ -74124,6 +74139,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Enchanter's Aristocracy"
+humancost 200
 nostdtroops
 classcitterr -4 #mines
 #                                            %  
@@ -74206,10 +74222,26 @@ reclimiter "+Master Engineer"
 selectclass 16  
 # Beholder
 setclassname "Absolute Despot"
+humancost 200
 setmaincom "Eye Tyrant"
 #                                            %  
 # gold die iron
 aiclass 0
+clearrec
+addcomrec   "Witch's Apprentice"               2     155  10    0
+templerec
+addcomrec   "Druid's Apprentice"                2     155  10    0
+templerec
+addcomrec   "Bakemono Shaman"                   2     155  10    0
+templerec
+addcomrec   "Horticulturist"                    1     175  10    0
+templerec
+addcomrec   "Horologist"                        1     175  10    0
+libraryrec
+addcomrec   "Cultist of the Deep"               2     145  20    0
+templerec
+addcomrec   "Goblin Shaman"                     2     135  20    0
+templerec
 addmercrec  "Bandit"               40  5   100   0    0
 addmercrec  "Brigand"                 40  5   100   0    0
 addmercrec  "Bandit"               40  5   100   0    0
@@ -74223,6 +74255,7 @@ addmercrec  "Brigand"                 20  5   100   0    0
 # Technocratic Mageocracy
 newclass
 setclassname     "Technocratic Mageocracy" 
+humancost 200
 #28
 classdescr "A Technocratic Mageocracy where decision-makers are selected on the basis of magical knowledge. A variant start focusing on magic users but with very weak non-mage recruitment options.^^Abilities:^Starts with a level 2 Magic Library and an Old Wizard. Cast Master of Magic (1000 gold, 100 gems) at the library to become an Archmage, then Magically Create Academy of Magic for a level 3 Academy.^Access to many resources but weak standard troop recruitment."
 clearrec
@@ -74294,6 +74327,7 @@ reclimiter "+Master Engineer"
 # Goblin King
 newclass
 setclassname     "Goblin Emperor (NPC)"
+humancost 200
 classdescr "The Goblin Emperor is an NPC nuisance faction adding flavor to a generated map. The Goblin Emperor on the Populum custom map is balanced for an Emperor difficulty with a Republic (Senator) start. The Goblin Emperor is most powerful early game being able to raise large armies quickly but falls off when facing powerful magical casters.^^For largest size maps set difficulty to Emperor and decrease by one difficulty for each map size reduction."
 clearrec
 clearstartunits
@@ -74468,6 +74502,7 @@ recxcost 15 2 #gems
 #Spectator Class
 newclass
 setclassname     "Spectator Soul"
+humancost 200
 setmaincom       "Spectator"
 classdescr "Spawn as a spectator soul with no ability to interact with game except as a passive watcher."
 #hometerr 223  
@@ -74490,6 +74525,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Anarchy"
+humancost 200
 setmaincom       "High Cultist"
 hometerr 161  
 # Deserted Port
@@ -74609,7 +74645,8 @@ libraryrec
 
 selectclass 21  
 # Voice of El
-#clearrec
+humancost 200
+clearrec
 clearstartunits
 clearstartterr
 #setclassname "Voice of El" #This Voice of El is made an NPC class due to limited modding.
@@ -74622,9 +74659,9 @@ templerec
 addmercrec  "Templar"                      20  10 100  0  30  
 recxcost 12 1
 templerec
-addmercrec  "Catapult"                     20  1   50  0  50
+addmercrec  "Catapult"                     20  1  100  0  50
 addmercrec  "Scout"                         10  1   15 10   0
-addcomrec   "Bishop"                        10      40 10   0
+addcomrec   "Bishop"                        10     140 10   0
 templerec
 setmaincom       "Arch Bishop"
 hometerr 25  
@@ -74676,6 +74713,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Illusionist Aristocracy"
+humancost 200
 
 #                                            %  
 # gold die iron
@@ -74733,6 +74771,7 @@ clearrec
 clearstartunits
 clearstartterr
 setclassname "Plutocratic Gerontocracy"
+humancost 200
 setmaincom       "Markgraf"
 classcitterr -1003
 hometerr 1  
@@ -74776,13 +74815,13 @@ reclimiter  "=Little Soulless"                # The preceding offer can only be 
 addmercrec  "Little Bane Fire Crossbow"       100  5    0   0    0
 recxcost 5  10                            # 10 Hands additional cost.
 reclimiter  "=Little Longdead"                # The preceding offer can only be used to upgrade Little Longdead unit(s).
-addcomrec   "Markgraf"                         10      45   5    0 # once per offer; extra.
+addcomrec   "Markgraf"                         10     145   5    0 # once per offer; extra.
 reclimiter  "-Markgraf"                       # Owning a Markgraf prevents the preceding offer.
 reclimiter  "-Malefic Markgraf"               # Owning a Malefic Markgraf prevents the preceding offer.
 reclimiter  "-Malefic Master"                 # Owning a Malefic Master prevents the preceding offer.
-addcomrec   "Markmeister"                      15      25   5    0 # once per offer; extra.
-addcomrec   "Markmann"                         20      20   5    0 # once per offer; extra.
-addcomrec   "Nekromant"                         4      55  10    0 # once per offer; extra; boosted chance if no caster (?).
+addcomrec   "Markmeister"                      15     125   5    0 # once per offer; extra.
+addcomrec   "Markmann"                         20     120   5    0 # once per offer; extra.
+addcomrec   "Nekromant"                         4     155  10    0 # once per offer; extra; boosted chance if no caster (?).
 libraryrec                                    # Each library point owned increases chance by an undocumented amount.
 
 
@@ -74877,36 +74916,36 @@ reclimiter "+Master Engineer"
 
 selectclass  7  # Barbarian
 #                                            %  # gold die iron
-addcomrec   "Spirit Guide"                   8      75 20   0
+addcomrec   "Spirit Guide"                   8     175 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Soothsayer"                     8      40 20   0
+addcomrec   "Soothsayer"                     8     150 20   0
 templerec                      # presumably +4% per temple, up to max +20%
 addcomrec   "Barbarian Leader"             100      25 10   0
 reclimiter  "-Barbarian Leader"
-addcomrec   "Mounted Chief"                 10      25 10   0
-addcomrec   "Crystal Priestess"              3      40 20   0
+addcomrec   "Mounted Chief"                 10     125 10   0
+addcomrec   "Crystal Priestess"              3     140 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Crystal Sorceress"              3      80 20   0
+addcomrec   "Crystal Sorceress"              3     180 20   0
 reclimiter  "+Crystal Priestess"
 reclimiter  "+Painted Crystal Priestess"
 reclimiter  "+Crystal High Priestess"
-addcomrec   "Garnet Priestess"               3      40 20   0
+addcomrec   "Garnet Priestess"               3     140 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Garnet Sorceress"               3      80 20   0
+addcomrec   "Garnet Sorceress"               3     180 20   0
 reclimiter  "+Garnet Priestess"
 reclimiter  "+Painted Garnet Priestess"
 reclimiter  "+Garnet High Priestess"
-addcomrec   "Jade Priestess"                 3      40 20   0
+addcomrec   "Jade Priestess"                 3     140 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Jade Sorceress"                 3      80 20   0
+addcomrec   "Jade Sorceress"                 3     180 20   0
 reclimiter  "+Jade Priestess"
 reclimiter  "+Painted Jade Priestess"
 reclimiter  "+Jade High Priestess"
 reclimiter  "+Jade Dragon Human Form"
 reclimiter  "+Jade Dragon Form"
-addcomrec   "Onyx Priestess"                 3      40 20   0
+addcomrec   "Onyx Priestess"                 3     140 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Onyx Sorceress"                 3      80 20   0
+addcomrec   "Onyx Sorceress"                 3     180 20   0
 reclimiter  "+Onyx Priestess"
 reclimiter  "+Painted Onyx Priestess"
 reclimiter  "+Onyx High Priestess"
@@ -74915,80 +74954,80 @@ reclimiter  "+Onyx Lich Mummy"
 
 selectclass  8  # Senator
 #                                            %  # gold die iron
-addcomrec   "Captain"                       10      40 10   0
+addcomrec   "Captain"                       10     140 10   0
 
 
 selectclass  9  # Pale One
 #                                            %  # gold die iron
-addcomrec   "Pale One Commander"            10      40 10   5
-addcomrec   "Ancient Pale One Commander"              1      60 20  15
-addcomrec   "Earth Reader"                   5      55 20   0
+addcomrec   "Pale One Commander"            10     140 10   5
+addcomrec   "Ancient Pale One Commander"              1     160 20  15
+addcomrec   "Earth Reader"                   5     155 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Oracle of Subterranean Fires"   0     150 30   0
+addcomrec   "Oracle of Subterranean Fires"   0     250 30   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Oracle of Subterranean Waters"  0     150 30   0
+addcomrec   "Oracle of Subterranean Waters"  0     250 30   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Oracle of the Dead"             0     150 30   0
+addcomrec   "Oracle of the Dead"             0     250 30   0
 templerec                      # presumably +4% per temple, up to max +20%
 
 
 selectclass 10  # Druid
 #                                            %  # gold die iron
-addcomrec   "Chieftain"                     10      40 10   0
-addcomrec   "Vergobret"                      8      30 10   0
-addcomrec   "Druid's Apprentice"             3      55 10   0
+addcomrec   "Chieftain"                     10     140 10   0
+addcomrec   "Vergobret"                      8     130 10   0
+addcomrec   "Druid's Apprentice"             3     155 10   0
 templerec                      # presumably +4% per temple, up to max +20%
 
 
 selectclass 11  # Burgmeister
 #                                            %  # gold die iron
-addcomrec   "Hogmeister"                    10      25  5   0
-addcomrec   "Horologist"                     2      75 10   0
+addcomrec   "Hogmeister"                    10     125  5   0
+addcomrec   "Horologist"                     2     175 10   0
 libraryrec                     # presumably +3% per library point, up to max +20%
-addcomrec   "Horticulturist"                 2      75 10   0
+addcomrec   "Horticulturist"                 2     175 10   0
 templerec                      # presumably +4% per temple, up to max +20%
 
 
 selectclass 12  # Warlock
 #                                            %  # gold die iron
-addcomrec   "Warlock's Apprentice"           3      55 20   0
+addcomrec   "Warlock's Apprentice"           3     155 20   0
 libraryrec                     # presumably +3% per library point, up to max +20%
 
 
 selectclass 13  # Priest King
 #                                            %  # gold die iron
-addcomrec   "Tribal King"                   10      40 20   0
-addcomrec   "Nahualli"                       3      55 20   0
+addcomrec   "Tribal King"                   10     140 20   0
+addcomrec   "Nahualli"                       3     155 20   0
 libraryrec                     # presumably +3% per library point, up to max +20%
-addcomrec   "Sun Temple Attendant"           3      45 20   0
+addcomrec   "Sun Temple Attendant"           3     145 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Blood Temple Attendant"         3      45 20   0
+addcomrec   "Blood Temple Attendant"         3     145 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Sky Temple Attendant"           3      45 20   0
+addcomrec   "Sky Temple Attendant"           3     145 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Rain Temple Attendant"          3      45 20   0
+addcomrec   "Rain Temple Attendant"          3     145 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Moon Temple Attendant"          3      45 20   0
+addcomrec   "Moon Temple Attendant"          3     145 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Death Temple Attendant"         3      45 20   0
+addcomrec   "Death Temple Attendant"         3     145 20   0
 templerec                      # presumably +4% per temple, up to max +20%
 
 
 selectclass 14  # Troll King
 #                                            %  # gold die iron
-addcomrec   "Goblin Chieftain"               7      25 20   0
-addcomrec   "Ogre Chief"                     3      35 20   0
-addcomrec   "Forest Giant"                   5      70 20   0
-addcomrec   "Goblin Shaman"                  4      35 20   0
+addcomrec   "Goblin Chieftain"               7     125 20   0
+addcomrec   "Ogre Chief"                     3     135 20   0
+addcomrec   "Forest Giant"                   5     170 20   0
+addcomrec   "Goblin Shaman"                  4     135 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Troll Shaman"                   2      75 50   0
+addcomrec   "Troll Shaman"                   2     175 50   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Goblin Hero"                    3      10 50   0
+addcomrec   "Goblin Hero"                    3      90 50   0
 
 
 selectclass 15  # Enchanter
 #                                            %  # gold die iron
-addcomrec   "Hedge Enchanter"         3      6 20   0
+addcomrec   "Hedge Enchanter"         3     200 20   0
 libraryrec                     # presumably +3% per library point, up to max +20%
 
 
@@ -74997,33 +75036,58 @@ selectclass 16  # Beholder
 
 
 selectclass 17  # Archmage
+humancost 200
+clearrec
 #                                            %  # gold die iron
+addcomrec   "Necromancer's Apprentice"          2     155  20    0
+libraryrec
+addcomrec   "Druid's Apprentice"                2     155  10    0
+templerec
+addcomrec   "Cultist"                           3     155  20    0
+templerec
+addcomrec   "Warlock's Apprentice"              2     155  20    0
+libraryrec
+addcomrec   "Enchanter's Apprentice"            2     155  20    0
+libraryrec
 
 
 selectclass 18  # Goblin King
+humancost 200
+clearrec
 #                                            %  # gold die iron
-addcomrec   "Goblin Chieftain"              10      25 20   0
-addcomrec   "Ogre Chief"                     5      35 20   0
-addcomrec   "Goblin Shaman"                  6      35 20   0
-templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Goblin Hero"                    5      10 50   0
+addunitrec  "Goblin"                         100 15  150   0    0
+addunitrec  "Ogre"                           100  1  125   0    0
+addunitrec  "Goblin Spearman"                100 15  150   0    0
+addunitrec  "Goblin Archer"                  100 10  150   0    0
+addunitrec  "Wolf Kin"                        50 10  150   0    0
+addunitrec  "Wolf Kin Reaver"                 50  7  100   0   10
+addunitrec  "Rock Troll"                       4  1  150   0   60
+addunitrec  "Troll"                            4  1  150   0   20
+addunitrec  "Forest Troll"                     4  1  150   0   10
+addunitrec  "Ettin"                           10  1  150   0    0
+addcomrec   "Goblin Chieftain"                 20     125  20    0
+addcomrec   "Ogre Chief"                        5     135  20    0
+addcomrec   "Goblin Shaman"                     6     135  20    0
+templerec
+addmercrec  "Goblin Murderer"                  5  1   75  40    0
+addcomrec   "Goblin Hero"                       5     110  50    0
 
 
 selectclass 19  # High Cultist
 #                                            %  # gold die iron
-addcomrec   "Cultist of the Deep"            6      45 20   0
+addcomrec   "Cultist of the Deep"            6     145 20   0
 templerec                      # presumably +4% per temple, up to max +20%
 
 
 selectclass 20  # Dwarf Queen
 #                                            %  # gold die iron
-addcomrec   "Dwarf Commander"               10      20  0  10
+addcomrec   "Dwarf Commander"               10     150  0  10
 reclimiter  "=Dwarf Worker"
 
 
 selectclass 21  # Voice of El
 #                                            %  # gold die iron
-addcomrec   "Bishop"                         5      40 10   0
+addcomrec   "Bishop"                         5     140 10   0
 templerec                      # presumably +4% per temple, up to max +20%
 
 reclimiter  "+Pontiff"
@@ -75034,36 +75098,36 @@ recxcost 12 10
 
 selectclass 22  # Illusionist
 #                                            %  # gold die iron
-addcomrec   "Illusionist's Apprentice"       3      55 20   0
+addcomrec   "Illusionist's Apprentice"       3     155 20   0
 libraryrec                     # presumably +3% per library point, up to max +20%
 
 
 selectclass 23  # Markgraf
 #                                            %  # gold die iron
-addcomrec   "Markgraf"                      10      45  5   0
+addcomrec   "Markgraf"                      10     145  5   0
 reclimiter  "-Markgraf"
 reclimiter  "-Malefic Markgraf"
 reclimiter  "-Malefic Master"
-addcomrec   "Markmeister"                   10      25  5   0
-addcomrec   "Nekromant"                      4      55 10   0
+addcomrec   "Markmeister"                   10     125  5   0
+addcomrec   "Nekromant"                      4     155 10   0
 libraryrec                     # presumably +3% per library point, up to max +20%
 
 
 selectclass 24  # Dryad Queen
 #                                            %  # gold die iron
-addcomrec   "Satyr Commander"               10      40 10   0
-addcomrec   "Hoplite Commander"              5      40 10   5
-addcomrec   "Centaur Commander"              5      50 15   5
-addcomrec   "Cataphract Commander"           3      50 15  10
-addcomrec   "Keeper of Traditions"           3      55 20   5
-addcomrec   "Minotaur Lord"                  2      55 20  10
-addcomrec   "Hierophant"                     2      65 20   0
+addcomrec   "Satyr Commander"               10     140 10   0
+addcomrec   "Hoplite Commander"              5     140 10   5
+addcomrec   "Centaur Commander"              5     150 15   5
+addcomrec   "Cataphract Commander"           3     150 15  10
+addcomrec   "Keeper of Traditions"           3     155 20   5
+addcomrec   "Minotaur Lord"                  2     155 20  10
+addcomrec   "Hierophant"                     2     165 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Centaur Sage"                   2      65 20   0
+addcomrec   "Centaur Sage"                   2     165 20   0
 libraryrec                     # presumably +3% per library point, up to max +20%
-addcomrec   "Hierophantide"                  2      65 20   0
+addcomrec   "Hierophantide"                  2     165 20   0
 templerec                      # presumably +4% per temple, up to max +20%
-addcomrec   "Dryad"                          1      65 20   0
+addcomrec   "Dryad"                          1     165 20   0
 templerec                      # presumably +4% per temple, up to max +20%
 
 
@@ -75079,6 +75143,7 @@ templerec                      # presumably +4% per temple, up to max +20%
 
 selectclass 25 #Scourge lord
 setclassname "Kleptocracy"
+humancost 200
 classdescr "Government by those who seek chiefly status and personal gain at the expense of the governed.^^The Scourge Lord is the undisputed ruler of the land, as it is he who determines which people should be allowed to live and which should be drained of their life to fuel the Scourge Lord's power.  The Scourge Lords is able to grant great power to his foremost servants.  These servants are called Heralds and they enforce the Scourge Lord's laws and expand his influence by conquering neighboring areas.^^For lesser spells the Scourge Lord and his Herald can drain life force from vegetation or living beings in the immediate surroundings.  But for powerful rituals, much more life force is needed, and for this purpose great pillars or pyramids are built that can extract life force from the surrounding lands.  Anything in the vicinity of such a site of power will soon be turned into barren wastelands as the very life is drained from the land.  Some living beings from such area will be turned into Ghouls and continue to serve the Scourge Lord, but most will simply die as their life force is stolen.^^These rituals of the Scourge Lord are very powerful and can be used to summon and control beasts, teleport entire armies or to further enhance the might of the Scourge Lord and his Heralds. The Scourge Lord will not share power and there can only be one master. Only if the Lord becomes a King will he allow his Heralds to advance in power and become Scourge Lords."
 clearrec
 clearstartunits
@@ -75128,6 +75193,7 @@ reclimiter  "-Scourge King"                   # Owning a Scourge King prevents t
 #change the recruitment to require cloud lord to mutate via rituals or require certain units to change into Airya.
 selectclass 26
 setclassname "Airya Aristocracy"
+humancost 200
 classdescr "The Cloud Lord is the ruler of the Airya, winged humanoids living on solid clouds far above the lands of Elysium. The Airya craft armors and weapons from magical gems and their forces are both swift and deadly. From his lofty abode the Cloud Lord has observed kingdoms rise and fall in Elysium. Now he has decided to rid the lands of incompetent and malicious rulers.^^The Cloud Lord can easily be mistaken for a Warlock of the Air, but where the warlock forms a pact with his chosen element, the Cloud Lord commands the beings of the sky through sheer magical power. Birds, elementals and mythical beasts of the skies are his to command as well as giants of thunder and frost; and even the elemental queens might come to his aid if properly called."
 classabdescr "The Cloud Lord starts with a citadel in the ‘Sky realm’ near a mountain top.^The Airya armies can fly over difficult terrains and between clouds.^Airya elites can be recruited for an additional cost in gems, but reduced gold cost.^^Eagle Kings, Cloud Lords and Cloud Casters collect gems.^Air Gems can be used for magic rituals. Other gems can be converted to air gems with an alchemy ritual, or used to recruit elite units."
 clearrec
@@ -75399,6 +75465,7 @@ reclimiter  "=Possessed Longdead Bandar"
 
 selectclass 30 # Guildmaster
 setclassname     "Corporatocracy"
+humancost 200
 clearrec
 addstartunits    "Heavy Infantry Guard"       4
 addstartunits    "Spearman"            12
@@ -85056,7 +85123,7 @@ descr "Barbarian King dares a beast cavalry to try and climb the largest tree in
 selectritual     "Werebear Spirit Journey"
 descr "Spirit shamans and alike can help Barbarian Warriors undergo a spirit journey allowing them to find their spirit animal becoming were versions of themselves."
 selectritual     "Beast Buddy"
-descr "Spirit shamans and alike can help Barbarian Beast Riders bond with more powerful beasts of nature depending on the location. This will turn beast cavalry into forest or desert themed versions that regain their mount in those locations instead of plains and savannah.^Keywords: Forests and Ancient Forests, and Desert-like terrain."
+descr "Spirit shamans and alike can help Barbarian Warriors bond with a beast of nature depending on the location, turning them into forest or desert themed beast cavalry. A second bonding lets those riders tame an even greater beast. These riders regain their mount in those locations instead of plains and savannah.^^Forests: Barbarian Warrior to Deer Cavalry, Deer Cavalry to Bear Cavalry.^Deserts: Barbarian Warrior to Camel Cavalry, Camel Cavalry to Elephant Cavalry.^^Keywords: Barbarian Warrior, Forests and Ancient Forests, and Desert-like terrain."
 selectritual     "Raise Hoburg Militia"
 descr "Convincing the local population to take up arms in public service is a time-consuming but less so when you grease hoburg palms. These raw recruits aren't suitable for much until trained and equipped better but may be useful in a pinch. Raising militia at a hoburg settlement scales depending on the size of settlement."
 selectritual     "Bulk Purchase Hoburg Armaments"
