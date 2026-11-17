@@ -59,7 +59,6 @@ hp 12
 
 selectmonster "Zweihander"
 hp 12
-meleeweapon 
 selectmonster "Longbowman"
 hp 10
 
@@ -24036,7 +24035,7 @@ selectmonster "Horned God"
 clearweapons
 spellweaponbonus  39   3  
 meleeweapon       15 "Large Golden Torc" 
-meleeweapon        "Large Snake" 
+meleeweapon        0 "Large Snake" 
 spellrange 3
 
 selectmonster "Lord of the Hunt"
@@ -24726,19 +24725,16 @@ meleeweapon 14   "Large Staff"
 selectmonster "Olm"                                                        
 clearweapons
 rangedweapon 4 306  
-meleeweapon     
 selectmonster "Olm Sage"                                                   
 clearweapons
 spellweapon  4   1  
 spellweapon  6   1  
 rangedweapon 4 306  
-meleeweapon     
 selectmonster "Olm Farseer"                                                
 clearweapons
 spellweapon  4   2  
 spellweapon  6   1  
 rangedweapon 4 306  
-meleeweapon     
 selectmonster "Cave Grub"                                                  
 clearweapons
 meleeweapon  7 667  
@@ -33595,7 +33591,7 @@ clearweapons
 mr                4  # Magic Resistance
 #mor              4  # Morale
 #str              3  # Strength
-rangedweapon        "Short-bow"
+rangedweapon      -1   "Short-bow"
 meleeweapon       -1   1  # Dagger (value -1: D2 pierce damage)
 ## Bitflag13         # Small Humanoid
 #allitemslots
@@ -33636,7 +33632,7 @@ clearweapons
 mr                4  # Magic Resistance
 #mor              4  # Morale
 #str              3  # Strength
-rangedweapon        "Short-bow"
+rangedweapon      -1   "Short-bow"
 meleeweapon       -1   1  # Dagger (value -1: D2 pierce damage)
 ## Bitflag13         # Small Humanoid
 #allitemslots
@@ -54771,7 +54767,7 @@ addstring "(-2)c*Priest"
 addstring "(-2)c*Priestess"    
 addstring "(124)c*Court Mage"
 addstring "(-3)c*Alchemist" 
-addstring "(-22)c*Renata"
+addstring "(-22)c*2:Renata"
 addstring "(-3)c*Hedge Wizard"
 addstring "(-28)c*Bard"
 addstring "c*Assassin"
@@ -54937,6 +54933,9 @@ addeventvar 375 #adds 1 to migration pool if the settlement reduces
 soundfx               22 # Sound effect when the ritual is cast: fear
 
 selectmonster "Ancient Pale One Commander"
+power 0 1
+
+selectmonster "Young High Pale One"
 power 0 1
 
 selectmonster "High Pale One"
@@ -67836,7 +67835,7 @@ addstring "(-22)c*Princess"
 addstring "(-22)c*Court Mage"         
 addstring "(-28)c*Bard"            
 addstring "(-2)c*Heliodromus"     
-addstring "(-22)c*Renata"          
+addstring "(-22)c*2:Renata"          
 addstring "(-22)c*Renatus"         
 addstring "(-2)c*Serpent Acolyte"
 addstring "(-64)c*Unexpected Hero"         
@@ -68964,7 +68963,7 @@ sum0chance 30
 sum1chance 30
 summoning
 addstring "!Error" 
-addstring "(-22)c*Renata" 
+addstring "(-22)c*2:Renata" 
 addstring "(-22)Knight"  
 addstring "(-22)c*Knight"               
 addstring "(-28)c*Untested Heroine"  
@@ -71667,7 +71666,7 @@ addstring     "(-2)c*Priestess"               #
 addstring     "(-2)c*Unknown Priest"               #
 addstring     "(-2)c*Monk"                #
 addstring     "(-64)c*Reveler"        #
-addstring     "(-1028)c*Renata"              #
+addstring     "(-1028)c*2:Renata"              #
 addstring     "(-2)Sicarii"           #
 addstring     "(-3)c*Hedge Wizard" 
 addstring     "(-3)c*Alchemist"               #
@@ -71713,7 +71712,7 @@ addstring     "(-101)c*Ice Druid"#
 addstring     "(-17)c*Sea Father"#near water
 addstring     "(-17)c*Hydromancer"#near water                     
 addstring     "c*Hedge Wizard"         
-addstring     "(-2)c*Renata"              
+addstring     "(-2)c*2:Renata"              
 addstring     "(-2)c*Priestess"#21 
 descr "An Inn located in a place with a large magic library will see many more magic-users if you buy a round for just for them to entice them to follow you. Sometimes even an Grand Wizard or a jealous fanatic will cause trouble if there happens to be a temple in the area."
 
@@ -72146,12 +72145,13 @@ apcost -1
 airare -1
 free                     # This ritual is learned for free and everyone will know it from the start if able to.
 summoning
+addstring     "c*Respected Heroine" #test
 #addstring    "c*3:Hedge Wizard" # Elements
 #addstring    "c*4:Hedge Wizard"
 #addstring    "c*5:Hedge Wizard" #Necromancer
 #addstring    "c*6:Hedge Wizard"  #Illusionism
 #addstring    "c*7:Hedge Wizard"
-addstring    "c*Bandit Leader" 
+#addstring    "c*Bandit Leader" 
 #addstring     "!Error"                   #
 #addstring     "c*0:Renata & c*1:Renata & c*2:Renata & c*3:Renata & c*4:Renata"                   #
 #addstring     "!Error"                   #
@@ -86777,14 +86777,12 @@ newritpow
 newritual "Induct to the Priesthood"
 descr "At a temple a Respected Heroine or Amazon Priestess is inducted as Renata, oracle of her order, on the path to High Renata and imperial marriage."
 level 1
-levelreq 1
 cost 12  50
 terr -2
 soundfx               88
 castertarg
 forgetrits
 updatehome
-levelup 2
 free
 gainrit -34   # "Oracle of the Temple"
 promotion -1
@@ -86797,7 +86795,7 @@ addstring "5:Renata"
 addstring "Onyx Priestess"
 addstring "6:Renata"
 addstring "Respected Heroine"
-addstring "Renata"
+addstring "2:Renata"
 
 selectmonster "Respected Heroine"
 power 0 1
