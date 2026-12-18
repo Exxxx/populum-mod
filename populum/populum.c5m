@@ -60126,6 +60126,7 @@ newrit 3
 newrit 2
 newrit 1
 forgetcurrit
+gainrit 581   # "Buy into the Guild"
 terr -1013 # expanded Human settlement
 rebateterr50 -31 #Walls=50% off
 rebateterr20 -28 #Towns+=20% off
@@ -75329,15 +75330,15 @@ libbonusdescr          "No human wizards, relies on White Ones"
 templebonusdescr       "White One recruitment, Jungle Shrines enhance rituals"
 otherplanar
 clearrec
-addunitrec  "Markata"                     100 30   10  1  0
-addunitrec  "Markata Archer"                100 25   12  1  0
-addunitrec  "Vanara Soldier"                 80 10   25  2  1
-addunitrec  "Vanara Archer"                  80 10   25  2  0
+addunitrec  "Markata"                       100 30  100   1   0
+addunitrec  "Markata Archer"                100 25   85   1   0
+addunitrec  "Vanara Soldier"                 80 10   80   2  20
+addunitrec  "Vanara Archer"                  80 10   80   2  20
 addunitrec  "Bandar"                         40  5  100  5  5
 reclimiter "+Bandaraja"
-addmercrec  "Atavi Warrior"                  30 10   15  1  0
+addmercrec  "Atavi Warrior"                  30 10   80   1   0
 recterr 348 # Only in Atavi Villages
-addmercrec  "Atavi Archer"                   30 10   15  1  0
+addmercrec  "Atavi Archer"                   30 10   80   1   0
 recterr 348
 addcomrec   "Vanara Captain"                 30     100 10  5
 addcomrec   "Bandar Chief"                   15     200 15 10
@@ -75352,20 +75353,20 @@ addcomrec   "White One Rishi"                 5     400 20  0
 recxcost 15 10
 templerec
 #                                              %  Nbr Gold GD Iron
-addunitrec  "Markata"                         100 15   10   0  0
-addunitrec  "Markata Archer"                  100 15   12   0  0
-addunitrec  "Atavi Archer"                    100  5   15   0  0
-addunitrec  "Atavi Warrior"                   100  5   15   0  0
-addunitrec  "Vanara Archer"                   100  5   25   0  5
-addunitrec  "Vanara Soldier"                  100  5   25   0  5
-addunitrec  "Vanara Swordsman"                100  5   30   0  8
-addunitrec  "Bandar Archer"                   100  3   45   0  0
+addunitrec  "Markata"                       100 15   50   0   0
+addunitrec  "Markata Archer"                100 15   50   0   0
+addunitrec  "Atavi Archer"                  100  5   40   0   0
+addunitrec  "Atavi Warrior"                 100  5   40   0   0
+addunitrec  "Vanara Archer"                 100  5   40   0  10
+addunitrec  "Vanara Soldier"                100  5   40   0  10
+addunitrec  "Vanara Swordsman"              100  5   50   0  10
+addunitrec  "Bandar Archer"                 100  3   50   0   0
 addunitrec  "Bandar Warrior"                  100  3   50   0 10
-addunitrec  "Heavy Bandar Archer"             100  3   60   0 15
+addunitrec  "Heavy Bandar Archer"           100  3   60   0  20
 reclimiter  "+Bandaraja"
 addunitrec  "Heavy Bandar Warrior"            100  3   70   0 20
 reclimiter  "+Bandaraja"
-addunitrec  "Bandar Swordsman"                100  3   65   0 18
+addunitrec  "Bandar Swordsman"              100  3   65   0  20
 reclimiter  "+Bandaraja"
 addcomrec   "Bandaraja"                        10    250   0 15
 recxcost    15 5 # Gems for spiritual leadership
@@ -75422,14 +75423,14 @@ templerec
 reclimiter "+Raksharaja"
 # Corrupted/enslaved units might be slightly cheaper in gold or have other costs
 #                                               %  Nbr Gold GD Iron
-addunitrec  "Markata"                         100 15    8   0  0 # Cheaper fodder
-addunitrec  "Markata Archer"                  100 15   10   0  0
-addunitrec  "Atavi Archer"                    100  5   12   0  0 # Renamed to Corrupted Atavi Archer in concept
-addunitrec  "Atavi Warrior"                   100  5   12   0  0 # Renamed to Corrupted Atavi Warrior in concept
-addunitrec  "Vanara Archer"                   100  5   20   0  3 # Renamed to Corrupted Vanara Archer in concept
-addunitrec  "Vanara Soldier"                  100  5   20   0  3 # Renamed to Corrupted Vanara Soldier in concept
-addunitrec  "Vanara Swordsman"                100  5   25   0  6
-addunitrec  "Bandar Archer"                   100  3   40   0  0 # Renamed to Half-Demon Bandar Archer
+addunitrec  "Markata"                       100 15   45   0   0 # Cheaper fodder
+addunitrec  "Markata Archer"                100 15   45   0   0
+addunitrec  "Atavi Archer"                  100  5   35   0   0 # Renamed to Corrupted Atavi Archer in concept
+addunitrec  "Atavi Warrior"                 100  5   35   0   0 # Renamed to Corrupted Atavi Warrior in concept
+addunitrec  "Vanara Archer"                 100  5   35   0   8 # Renamed to Corrupted Vanara Archer in concept
+addunitrec  "Vanara Soldier"                100  5   35   0   8 # Renamed to Corrupted Vanara Soldier in concept
+addunitrec  "Vanara Swordsman"              100  5   45   0   8
+addunitrec  "Bandar Archer"                 100  3   45   0   0 # Renamed to Half-Demon Bandar Archer
 addunitrec  "Bandar Warrior"                  100  3   45   0  8 # Renamed to Half-Demon Bandar Warrior
 addunitrec  "Kala-Mukha Warrior"              100  3   75   0 10
 recxcost    4 5 # Sacrifices
@@ -87230,8 +87231,10 @@ newritpow
 newritual "Raise Faithful Levy"
 descr "A Paladin raises zealots from a settlement to defend the faithful."
 level 1
+cost 0 50 # Gold
 terr -1013
 rebateterr20 -2
+apcost 2 # Actual AP cost: 3
 summoning
 sacrscale
 soundfx 57
@@ -87249,6 +87252,7 @@ nearby3req -32
 summoning
 sacrscale
 cost 5 25 # Hands
+apcost 2 # Actual AP cost: 3
 soundfx 57
 free
 addstring "2d6+2*Longdead"
@@ -87258,7 +87262,8 @@ newritual "Raise Blood Cult Levy"
 descr "A Demon Knight summons bloodsworn fanatics and lesser demons from an Infernal Citadel in Inferno."
 level 1
 terr -36
-cost 4 25 # Blood
+cost 4 50 # Blood
+apcost 2 # Actual AP cost: 3
 summoning
 soundfx 57
 free
@@ -87283,7 +87288,9 @@ addstring "(-)Trained Guard"
 newritual "Raise Band Levy"
 descr "A Loner Knight gathers scouts and brigands from the wilderness to his banner."
 level 1
+cost 0 75 # Gold
 terr -103
+apcost 2 # Actual AP cost: 3
 summoning
 soundfx 57
 free
@@ -87310,6 +87317,105 @@ power 0 1
 
 selectmonster "Druid Baron"
 power 0 2
+
+#Strange Mask of Power: a path to the Scourge Lord outside Kleptocracy
+newritpow
+newritual "Unearth the Strange Mask"
+descr "Rumors tell of a golden mask of power buried among the dead or hoarded in the lairs of brigands. A ruthless digger of graves, slaver or bandit chief may search for it, and whoever puts it on will be remade as a Scourge Lord.^^Only one Scourge Lord may walk Elysium at a time, so the mask cannot be found while a Scourge Lord or Scourge King lives.^^This ritual is not guaranteed to work and the gold is spent either way."
+level 1
+cost 0 300 # Gold
+terr -1020 # Graveyards and Brigand Lair
+apcost 3 # Actual AP cost: 4
+airare -1 # AI will never cast this ritual (keeps NPC Bandit Kings intact).
+castertarg
+ornext 80 # 20% to find the mask
+soundfx 57
+forgetcurrit
+transformtarg 1
+gainrit -1062   # "Construct Pillar of Power"
+gainrit -1056   # "Appoint Herald"
+gainrit -1061   # "Scourge Summons"
+gainrit -1066   # "Lesser Ritual of Scourge Mastery"
+gainrit -1064   # "Grand Ritual of Scourge Mastery"
+gainrit -1065   # "Ritual of Scourge Mastery"
+gainrit -1058   # "Construct Pyramid of Power"
+updatehome
+addstring "Scourge Lord"
+nomonworldreq 1
+addstring "(-)Scourge Lord"
+addstring "(-)Scourge King"
+soundfx 114
+free
+
+newritual "Loot the Strange Mask"
+descr "Rumors tell of a golden mask of power lost on an old battlefield. A ruthless digger of graves, slaver or bandit chief may search for it, and whoever puts it on will be remade as a Scourge Lord.^^Only one Scourge Lord may walk Elysium at a time, so the mask cannot be found while a Scourge Lord or Scourge King lives.^^This ritual is not guaranteed to work and the gold is spent either way."
+level 1
+cost 0 300 # Gold
+terr 19 # Old Battlefield
+apcost 3 # Actual AP cost: 4
+airare -1 # AI will never cast this ritual (keeps NPC Bandit Kings intact).
+castertarg
+ornext 80 # 20% to find the mask
+soundfx 57
+forgetcurrit
+transformtarg 1
+gainrit -1063   # "Construct Pillar of Power"
+gainrit -1057   # "Appoint Herald"
+gainrit -1062   # "Scourge Summons"
+gainrit -1067   # "Lesser Ritual of Scourge Mastery"
+gainrit -1065   # "Grand Ritual of Scourge Mastery"
+gainrit -1066   # "Ritual of Scourge Mastery"
+gainrit -1059   # "Construct Pyramid of Power"
+updatehome
+addstring "Scourge Lord"
+nomonworldreq 1
+addstring "(-)Scourge Lord"
+addstring "(-)Scourge King"
+soundfx 114
+free
+
+selectmonster "Slaver"
+power 0 1
+
+selectmonster "Grave Robber"
+power 0 1
+
+selectmonster "Bandit Lord"
+power 0 1
+
+selectmonster "Bandit King"
+power 0 1
+
+selectmonster " Bandit King"
+power 0 1
+
+#Buy into the Guild: a path to the Guildmaster outside Corporatocracy
+newritpow
+newritual "Buy into the Guild"
+descr "A wealthy Merchant sponsors a Guild Merchant at a trading settlement. With gold, gems and the Ritual of Mastery the Guild Merchant can rise to become a Guildmaster.^^Only one guild leader (Guild Merchant, Guildmaster or Merchant Prince) may serve a player at a time.^^Twenty percent off in a City of Merchants."
+level 1
+cost 0 400 # Gold
+terr -1021 # Trade settlements
+rebateterr20 273 # City of Merchants
+apcost 3 # Actual AP cost: 4
+airare 5
+summoning
+addstring "c*Guild Merchant"
+nomonplayerreq 1
+addstring "(-)Guild Merchant"
+addstring "(-)Guildmaster"
+addstring "(-)Merchant Prince"
+soundfx 57
+nostart
+
+selectmonster "Merchant"
+power 0 1
+
+selectmonster "Guild Merchant"
+hp 8
+gold -3
+rearpos
+limitgold 10
 
 selectritual "Wild Knighthood"
 descr "With a druid present to perform the bonding rites, a Baron may elevate beast cavalry into true beast knights who ride wild forest mounts.^^Keywords: Forests and Ancient Forests, Druid, Elder Druid, Allied Elder Druid, Bloodhenge Druid"
