@@ -477,6 +477,7 @@ newunits -2 "c*Director Tool" #Spawns the director tool
 #newunits -2 "c*Warlock's Apprentice" #test
 #newunits -2 "c*Princess" #test
 #newunits -2 "c*Baroness" #test
+#newunits -2 "c*Respected Heroine" #test
 
 #newunits -2 "c*Old Weapon Master" #test
 #newunits -2 "30*Nephil Offspring" #test

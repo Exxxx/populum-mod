@@ -1,0 +1,109 @@
+#Cheats file
+
+icon "popbannercheat.tga"
+description "A cheat mod for Populum, this cheat mod only works for the first player slot. You will receive a large amount of all resources and a special director tool."
+modprio 9
+#addresources 0 0 500        # resources
+#addresources 0 1 100        # resources
+#addresources 0 2 100        # resources
+#addresources 0 3 100        # resources
+#addresources 0 4 100        # resources
+#addresources 0 5 100        # resources
+#addresources 0 7 100        # resources
+#addresources 0 8 100        # resources
+#addresources 0 9 100        # resources
+#addresources 0 10 100       # resources
+#addresources 0 12 100       # resources
+#addresources 0 14 100       # resources
+#endevent
+
+
+##Cheats
+#playerevent
+##+player 15 #sets the player, player 0=player 1 (green default)
+#+player 0 #sets the player, player 0=player 1 (green default)
+#+turnnbr -1
+#newunits -2 "c*Director Tool" #Spawns the director tool
+##newunits -2 "c*Engineer" #test
+#addresources -2 0 50000        # resources
+#addresources -2 1 10000        # resources
+#addresources -2 2 10000        # resources
+#addresources -2 3 10000        # resources
+#addresources -2 4 10000        # resources
+#addresources -2 5 10000        # resources
+#addresources -2 7 10000        # resources
+#addresources -2 8 10000        # resources
+#addresources -2 9 10000        # resources
+#addresources -2 10 10000       # resources
+#addresources -2 12 10000       # resources
+#addresources -2 14 10000       # resources
+#endevent
+##cleanup change team to replace melting
+#playerevent
+#+hasunit -2 "Change Team"
+#killunit 9999
+#endevent
+
+playerevent
+#+player 15 #sets the player, player 0=player 1 (green default)
++player 0 #sets the player, player 0=player 1 (green default)
+#+player 7 #sets the player, player 0=player 1 (green default) 7=senator 8= mage on GOT203
++turnnbr -1
+newunits -2 "c*Director Tool" #Spawns the director tool
+#newunits -2 "c*Gigax the Awesome" #test
+#newunits -2 "c*Grand Wizard" #test
+#newunits -2 "c*Heroine" #test
+#newunits -2 "c*Unexpected Hero" #test
+#newunits -2 "c*Farmer" #testp
+#newunits -2 "Frost Warrior" #testp
+#newunits -2 "growbase" #testp
+#newunits -2 "Warrior Totem" #testp
+#newunits -2 "c*Succubus" #testp
+#newunits -2 "c*Ice Witch" #testp
+#newunits -2 "c*New 309" #test
+#newunits -2 "c*Warlock's Apprentice" #test
+#newunits -2 "c*Princess" #test
+#newunits -2 "c*Baroness" #test
+
+#newunits -2 "c*Old Weapon Master" #test
+#newunits -2 "30*Nephil Offspring" #test
+#newunits -2 "c*Alchemist" #test
+#newunits -2 "c*Master Alchemist" #test
+#newunits -2 "c*Princess" #test
+#newunits -2 "Princess" #test
+#newunits -2 "c*Emperor" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #testp
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "c*Captain" #test
+#newunits -2 "1*Creeping Doom" #test
+#newunits -2 "c*Bard" #test
+#newunits -2 "c*Slaver" #test
+#newunits -2 "c*Pristine Onyx Golem" #test
+#newunits -2 "c*Assassin" #test
+#newunits -2 "2*Enslaved Princess" #test
+
+addresources -2 0 500000     # resources
+addresources -2 1 100000     # resources
+addresources -2 2 100000     # resources
+addresources -2 3 100000     # resources
+addresources -2 4 100000     # resources
+addresources -2 5 100000     # resources
+addresources -2 6 100000     # resources
+addresources -2 7 100000     # resources
+addresources -2 8 100000     # resources
+addresources -2 9 100000     # resources
+addresources -2 10 100000     # resources
+addresources -2 11 10000     # resources
+addresources -2 12 100000     # resources
+addresources -2 13 10000     # resources
+addresources -2 14 100000     # resources
+endevent
+
